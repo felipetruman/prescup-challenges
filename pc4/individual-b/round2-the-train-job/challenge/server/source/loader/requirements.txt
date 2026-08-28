@@ -1,5 +1,5 @@
-pydantic~=1.9.1
-starlite~=1.7.2
+pydantic~=2.13.5
+starlite~=1.51.16
 RestrictedPython~=5.2
-requests~=2.28.1
-python-jose~=3.3.0
+requests~=2.34.2
+python-jose~=3.5.0
