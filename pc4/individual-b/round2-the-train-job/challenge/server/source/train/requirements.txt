@@ -1,4 +1,4 @@
-starlette==0.20.4
-starlite==1.7.2
-python-jose==3.3.0
-pytest~=7.1.2
+starlette==1.3.1
+starlite==2.0.0a1
+python-jose==3.4.0
+pytest~=9.1.1
